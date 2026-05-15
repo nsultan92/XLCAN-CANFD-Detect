@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <RootNamespace>XLCAN_CANFD_Detect</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="vxlapi_NET">
+      <HintPath>..\..\..\..\Public\Documents\Vector\XL Driver Library 25.20.14.0\bin\vxlapi_NET.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
